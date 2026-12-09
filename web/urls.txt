@@ -1,0 +1,7 @@
+# Eine Adresse pro Zeile, Zeilen mit # werden ignoriert
+https://www.kernel.org/
+https://www.apache.org/licenses/LICENSE-2.0.txt
+https://www.debian.org/social_contract
+https://api.github.com/zen
+https://www.debian.org/diese-seite-gibt-es-nicht
+https://gibt-es-nicht-12345.example
